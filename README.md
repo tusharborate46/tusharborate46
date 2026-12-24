@@ -1,127 +1,186 @@
 <div align="center">
- 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E7490,100:38BDF8&height=230&section=header&text=Tushar%20Borate&fontSize=58&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Systems%20%7C%20Applied%20ML&descSize=18&descAlignY=58" alt="Tushar Borate - Full-Stack Developer" />
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&height=40&lines=MERN+stack+web+applications;Privacy-first+systems+and+secure+design;Offline-first+mesh+networking;Embedded+IoT+and+applied+machine+learning" alt="MERN web apps, privacy-first systems, offline-first networking, embedded IoT and applied ML" />
- 
-<br/>
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tushar-borate-ba7a792b6)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boratetushar46@gmail.com)
-[![Repositories](https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tusharborate46?tab=repositories)
- 
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,40:7C3AED,75:FF00C8,100:00F7FF&height=240&section=header&text=TUSHAR%20BORATE&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=I%20build%20systems%20that%20work%20when%20the%20cloud%20doesn%27t&descSize=19&descAlignY=60" alt="Tushar Borate - I build systems that work when the cloud doesn't" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=1500&pause=500&color=00FF9C&background=0D1117&multiline=true&repeat=true&width=720&height=260&lines=%24+whoami;%3E+Tushar+Borate+%7C+Full-Stack+Developer;%24+cat+focus.txt;%3E+privacy+%7C+offline-first+%7C+embedded+%7C+ML;%24+git+log+--recent;%3E+CIVIME+frontend+%2B+WFH-WatchFace;%24+status+--collab;%3E+OPEN.+Send+me+your+craziest+idea." alt="Terminal: Tushar Borate, Full-Stack Developer. Focus: privacy, offline-first, embedded, ML. Open to collaboration." />
+
+<br/><br/>
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tushar-borate-ba7a792b6)
+[![Email](https://img.shields.io/badge/EMAIL_ME-FF00C8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boratetushar46@gmail.com)
+[![Repositories](https://img.shields.io/badge/ALL_REPOS-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tusharborate46?tab=repositories)
+
 </div>
- 
+
 ---
- 
-## About
- 
+
+## Problems I like solving
+
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
+
+### 👁️
+**Face verification<br/>without the cloud**
+
+Matching runs in the browser. Only an encrypted embedding is ever stored.
+
+[`WFH-WatchFace`](https://github.com/tusharborate46/wfh-watchface)
+
+</td>
+<td width="25%" align="center" valign="top">
+
+### 📡
+**Messaging<br/>without internet**
+
+Phones relay signed messages over BLE until one gets online.
+
+[`Offline Mesh`](https://github.com/tusharborate46/Resilient-Offline-Mesh-Communication-Protocol)
+
+</td>
+<td width="25%" align="center" valign="top">
+
+### 🖐️
+**Control<br/>without a keyboard**
+
+An ESP32 reads hand gestures in real time to drive IoT devices.
+
+[`XGestura`](https://github.com/tusharborate46/XGestura)
+
+</td>
+<td width="25%" align="center" valign="top">
+
+### 🎙️
+**An assistant<br/>you just talk to**
+
+A voice agent that calls real tools through an MCP server.
+
+[`F.R.I.D.A.Y.`](https://github.com/tusharborate46/BOB-AI-agent)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Now
+
 ```ts
 const tushar = {
-  role: "Full-Stack Developer",
-  education: "B.Tech Computer Engineering @ MMCOE, Pune (2028)",
-  focus: ["Web apps", "Privacy-first systems", "Offline-first networking", "Embedded IoT", "Applied ML"],
+  role: "Full-Stack Developer (MERN)",
+  education: "B.Tech Computer Engineering @ MMCOE, Pune · CGPA 8.39 · 2028",
   experience: [
-    "Team Lead & Frontend Developer Intern @ CIVIME",
-    "Data Analyst & Digital Marketing Intern @ Brilliant Info Systems",
+    "Team Lead & Frontend Developer Intern @ CIVIME (remote)",
+    "Data Analyst & Digital Marketing Intern @ Brilliant Info Systems (onsite)",
   ],
   building: ["CIVIME marketplace frontend", "WFH-WatchFace"],
   learning: ["Computer Networks"],
   openTo: ["Collaborations", "Hackathons", "Internships"],
 };
 ```
- 
-## Experience & Education
- 
-| | Role | Organization | Period |
-|---|---|---|---|
-| **Work** | Team Lead & Frontend Developer Intern (Remote) | CIVIME | Dec 2026 – Present |
-| **Work** | Data Analyst & Digital Marketing Intern (Onsite) | Brilliant Info Systems Pvt. Ltd. | Dec 2026 – Present |
-| **Education** | B.Tech, Computer Engineering · CGPA 8.39 | Marathwada Mitra Mandal's College of Engineering, Pune | 2024 – 2028 |
- 
+
 ---
- 
+
 ## Featured Projects
- 
+
 <table>
 <tr>
 <td width="50%" valign="top">
- 
+
 ### [WFH-WatchFace](https://github.com/tusharborate46/wfh-watchface)
 Privacy-first remote employee verification. Face matching runs on the employee's device, so no images, video or raw biometrics leave the browser. Only an AES-256 encrypted 128-d embedding is stored. Separate employee and manager portals.
- 
+
 `React` `Vite` `Tailwind` `Express` `Supabase` `face-api.js`
- 
+
 </td>
 <td width="50%" valign="top">
- 
+
 ### [Offline Mesh Communication Protocol](https://github.com/tusharborate46/Resilient-Offline-Mesh-Communication-Protocol)
-Delay-tolerant Android messaging over a BLE mesh. Devices relay messages by gossip propagation and publish to a backend as soon as any node gets internet. Ed25519-signed messages, eventually consistent delivery.
- 
+Delay-tolerant Android messaging over a BLE mesh. Devices relay by gossip propagation and publish to a backend once any node reaches the internet. Ed25519-signed messages, eventually consistent delivery.
+
 `Java` `Android` `BLE` `Ed25519`
- 
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
- 
+
 ### [F.R.I.D.A.Y. Voice Agent](https://github.com/tusharborate46/BOB-AI-agent)
-Voice AI assistant. A LiveKit pipeline (speech-to-text, Gemini 2.5 Flash, text-to-speech) calls tools exposed by a FastMCP server over SSE.
- 
+A LiveKit voice pipeline (speech-to-text, Gemini 2.5 Flash, text-to-speech) that calls tools exposed by a FastMCP server over SSE.
+
 `Python` `LiveKit` `FastMCP` `Gemini`
- 
+
 </td>
 <td width="50%" valign="top">
- 
+
 ### [TrafficSense](https://github.com/tusharborate46/DSML_mini_project)
 Streamlit dashboard that classifies hourly traffic congestion (Low to Very High) from time, weather and holiday features. Compares Decision Tree, Random Forest and Logistic Regression with a chronological split.
- 
+
 `Python` `Streamlit` `ML`
- 
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
- 
+
 ### [XGestura](https://github.com/tusharborate46/XGestura)
 Real-time hand-gesture recognition on an ESP32 with a motion sensor, built for gesture-based control of IoT devices.
- 
+
 `C++` `ESP32` `IMU`
- 
+
 </td>
 <td width="50%" valign="top">
- 
+
 ### [CIVIME Home](https://github.com/tusharborate46/CIVIME)
 Frontend for the CIVIME marketplace homepage, built while leading the web team.
- 
+
 `TypeScript` `Vite`
- 
+
 </td>
 </tr>
 </table>
- 
-### Architecture
- 
-```mermaid
-flowchart LR
-    classDef n fill:#0F172A,stroke:#38BDF8,color:#E2E8F0
-    A["Browser<br/>face-api.js<br/>on-device matching"]:::n -- "128-d embedding only" --> B["Express API<br/>JWT auth"]:::n
-    B -- "AES-256 encrypt" --> C[("Supabase<br/>PostgreSQL")]:::n
-```
- 
-```mermaid
-flowchart LR
-    classDef n fill:#0F172A,stroke:#38BDF8,color:#E2E8F0
-    A["Sender<br/>offline"]:::n -- BLE --> B["Relay<br/>offline"]:::n
-    B -- BLE --> C["Gateway<br/>online"]:::n
-    C -- Internet --> D["Backend"]:::n
-```
- 
+
 <details>
-<summary><b>More projects</b></summary>
- 
+<summary><b>▶ How the offline mesh delivers a message</b></summary>
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant S as Sender (offline)
+    participant R as Relay (offline)
+    participant G as Gateway (online)
+    participant B as Backend
+    S->>R: Signed message over BLE
+    Note over R: Verify signature, drop duplicates, store
+    R->>G: Gossip relay over BLE
+    G->>B: Publish once internet is available
+```
+
+</details>
+
+<details>
+<summary><b>▶ How WFH-WatchFace keeps biometrics private</b></summary>
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant E as Employee browser
+    participant A as Express API
+    participant D as Supabase
+    Note over E: face-api.js runs locally, frames never leave the device
+    E->>E: Camera frame to 128-d embedding
+    E->>A: Embedding only (JWT auth)
+    A->>A: AES-256 encrypt
+    A->>D: Store encrypted embedding
+```
+
+</details>
+
+<details>
+<summary><b>▶ More projects</b></summary>
+
 <br/>
- 
+
 | Project | Description | Stack |
 |---|---|---|
 | [Hostel Complaint Tracker](https://github.com/tusharborate46/EDI-Hostel_Complaint_Tracker_and_Escalation_Matrix) | Complaint portal with a severity-based SLA matrix and escalation path visualization (EDI project). | HTML, CSS, JavaScript |
@@ -130,57 +189,59 @@ flowchart LR
 | [Student Achievement Wall of Fame](https://github.com/tusharborate46/StudentAchivement) | Web portal to record and showcase student achievements. | Node.js, MySQL, JavaScript |
 | [ContentStudio](https://github.com/tusharborate46/AI-Bharat) | Blog drafts, summaries, captions and posting strategy, with light/dark theme. | HTML, CSS, JavaScript |
 | [CrisisSync](https://github.com/tusharborate46/Solution_Challenge) | Emergency response system with mobile SOS and a live dashboard. | Node.js, Express, Socket.io, MongoDB, React, React Native |
- 
+
 </details>
- 
+
 ---
- 
-## Tech Stack
- 
-**Languages**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
- 
-**Frontend**
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
- 
-**Backend & Databases**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
- 
-**Tools & Platforms**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
- 
+
+## Build Log
+
+```mermaid
+timeline
+    title Shipping, month by month
+    2024 : Phone Directory in C
+    2025 : C++ practicals
+    Q1 2026 : ContentStudio : Fake Certificate Detector : Student Achievement Wall of Fame : CrisisSync
+    Apr 2026 : Offline Mesh Protocol : XGestura : Anki Clone : Secure Notes Portal
+    Jun 2026 : F.R.I.D.A.Y. voice agent
+    Aug to Oct 2026 : Hostel Complaint Tracker : TrafficSense
+    Dec 2026 : CIVIME team lead : Brilliant Info Systems : WFH-WatchFace and CIVIME frontend
+```
+
 ---
- 
-## GitHub Analytics
- 
+
+## Loadout
+
 <div align="center">
- 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=tusharborate46&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharborate46&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
- 
-<img src="https://streak-stats.demolab.com/?user=tusharborate46&theme=tokyonight&hide_border=true" alt="Contribution streak" />
- 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tusharborate46&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
- 
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,mongodb,mysql,postgres,supabase,tailwind,vite,html,css&theme=dark&perline=13" alt="JavaScript, TypeScript, React, Node.js, Express, MongoDB, MySQL, PostgreSQL, Supabase, Tailwind, Vite, HTML, CSS" />
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,androidstudio,arduino,git,github,postman,vscode&theme=dark&perline=10" alt="Python, Java, C++, C, Android Studio, Arduino, Git, GitHub, Postman, VS Code" />
+
+</div>
+
+---
+
+## Power Level
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=tusharborate46&show_icons=true&hide_border=true&bg_color=0D0221&title_color=00F7FF&text_color=C9D1D9&icon_color=FF00C8" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharborate46&layout=compact&langs_count=8&hide_border=true&bg_color=0D0221&title_color=00F7FF&text_color=C9D1D9" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=tusharborate46&hide_border=true&background=0D0221&stroke=7C3AED&ring=FF00C8&fire=FF6B35&currStreakNum=ffffff&currStreakLabel=FF00C8&sideNums=00F7FF&sideLabels=00F7FF&dates=AAAAAA" alt="Contribution streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tusharborate46&bg_color=0D0221&color=00F7FF&line=FF00C8&point=ffffff&area=true&area_color=7C3AED&hide_border=true" alt="Contribution activity graph" />
+
+<img width="100%" src="https://raw.githubusercontent.com/tusharborate46/tusharborate46/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my contributions" />
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&height=50&lines=Got+an+idea%3F+Let's+build+it;Hardware%2C+networks%2C+or+web.+I'm+in." alt="Got an idea? Let's build it." />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,35:FF00C8,70:7C3AED,100:0D0221&height=140&section=footer" alt="" />
+
+</div>
 </div>
  
 <div align="center">
